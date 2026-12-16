@@ -1,0 +1,32 @@
+/* Doctor Appointment Form */
+.doctor-image {
+    width: 49%;
+    display: inline-block;
+}
+.doctor-image img {
+    width: 100%;
+}
+.form {
+    width: 49%;
+    display: inline-block;
+}
+h1 {
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    border-bottom: 2px solid red;
+}
+p {
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    font-family: "Lora", serif;
+}
+span {
+    color: blue;
+}
+input, textarea {
+    border: 1px solid gray;
+}
+button {
+    border: 1px solid black;
+}

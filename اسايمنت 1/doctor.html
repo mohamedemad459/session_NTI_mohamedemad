@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doctor Appointment Form</title>
+<link rel="stylesheet" href="doctor.css">
+</head>
+<body>
+<div class="parent">
+    <div class="doctor-image">
+        <img src="assets/doctor.png" alt="Doctor">
+    </div>
+    <div class="form">
+        <h1>Doctor Appointment Form</h1>
+        <form>
+            <p>Appointment Date <input type="date" name="date"></p>
+            <p>Appointment Time <input type="time" name="time"></p>
+            <p>Name <input type="text" placeholder="First" name="first">
+            <input type="text" placeholder="Last" name="last"></p>
+            <p>Gender
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female" checked> Female</p>
+            <p>Phone <input type="tel" placeholder="####" name="phone"></p>
+            <p>Address <input type="text" placeholder="city" name="city">
+            <input type="text" placeholder="state" name="state"></p>
+            <p>Your Query<br><textarea name="query" rows="4" cols="42"></textarea></p>
+            <p>Appointment Type<br>
+            <span>Select which appointment type(s) you require</span><br>
+            <input type="checkbox" name="type" value="cervix" checked> Cervix checkup<br>
+            <input type="checkbox" name="type" value="heart" checked> Heart checkup<br>
+            <input type="checkbox" name="type" value="eye"> Eye check-up<br>
+            <input type="checkbox" name="type" value="hearing"> Hearing Test</p>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>
